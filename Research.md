@@ -36,7 +36,7 @@ Happn is a dating app which main concept is meeting the people you pass on the s
 
 ### Functionality
 
-The main goal of Happn is connecting with people you've passed in real life, within a radius of about 250 meters — if they fit your specified requirements.
+The main goal of Happn is connecting with people you've passed in real life within a close radius — if they fit your specified requirements.
 
 ### User Interactions
 
