@@ -1,2 +1,2 @@
-## Research
-- [Benchmark](https://github.com/didiercatz/bt/wiki/Benchmark)
+## Project Tech
+- [Research](https://github.com/didiercatz/bt/wiki/Research)
