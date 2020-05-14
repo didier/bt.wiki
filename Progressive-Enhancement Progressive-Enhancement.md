@@ -1,5 +1,3 @@
-# Progressive Enhancement
-
 ## What is it?
 
 At its core, progressive enhancement is the _fine art_ of adding or enabling features based on platform support. To give an example, take this layout:
