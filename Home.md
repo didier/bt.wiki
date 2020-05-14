@@ -5,4 +5,4 @@
 
 ## Front-end 2
 
-- [Progressive](https://github.com/didiercatz/bt/wiki/Progressive)
+- [Progressive-Enhancement](https://github.com/didiercatz/bt/wiki/Progressive-Enhancement)
