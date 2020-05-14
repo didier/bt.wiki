@@ -14,6 +14,6 @@
 
 ## Wireframes
 
-| Swiping                                                                                    | Match List                                                                                        | Chat | Chat Typing |
-| :----------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ | ---- | ----------- |
-| ![Swiping](https://dsc.cloud/9e026c/placarding-nontheocratic-interventionists-glycans.png) | ![Chat Typing](https://dsc.cloud/9e026c/searchableness-glycols-interferometric-rhamnohexitol.png) |
+| Swiping                                                                             | Match List                                                                         | Chat                                                                              | Chat Typing                                                                                       |
+| :---------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| ![Swiping](https://dsc.cloud/9e026c/rechauffe-kolkozes-swashbucklers-doorplate.png) | ![Match List](https://dsc.cloud/9e026c/adequate-domelike-osteitides-lirellous.png) | ![Chat](https://dsc.cloud/9e026c/intersession-cuisinary-sailorproof-existant.png) | ![Chat Typing](https://dsc.cloud/9e026c/searchableness-glycols-interferometric-rhamnohexitol.png) |
