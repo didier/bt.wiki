@@ -26,5 +26,5 @@ The user could
 - send another user an image.
 
 ## Would (won't) have
-- group chats
-- location sharing
+- group chats;
+- location sharing.
