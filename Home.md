@@ -14,4 +14,4 @@
 
 ## Back-end
 
-- [Topic Research](https://github.com/didiercatz/bt/wiki/Progressive-Enhancement)
+- [Topic Research](https://github.com/didiercatz/team/wiki/Topic:-Relational-NoSQL-Database)
