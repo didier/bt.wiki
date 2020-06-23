@@ -81,3 +81,6 @@ functionOne(){
   }
 }
 ```
+
+## Resources
+- Mozilla Developer Network (MDN), Closures. (2020, May 30). Checked on June 18, 2020, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures/
