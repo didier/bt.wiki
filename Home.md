@@ -8,3 +8,4 @@
 ## Front-end 2
 
 - [Progressive Enhancement](https://github.com/didiercatz/bt/wiki/Progressive-Enhancement)
+- [Higher Order Functions](https://github.com/didiercatz/bt/wiki/Higher-Order-Functions)
