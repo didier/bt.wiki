@@ -10,3 +10,8 @@ const power = number => number**number // this returns a power of the given numb
 
 [1, 2, 3, 4].map(power) // returns a new array with powers: [1, 4, 27, 256]
 ```
+
+## Resources
+- Mozilla Developer Network (MDN), First-Class Function. (2020, Jan 3). Checked on June 17, 2020, from 
+https://developer.mozilla.org/en-US/docs/Glossary/First-class_Function#Example_Return_a_function
+
