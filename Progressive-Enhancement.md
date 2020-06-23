@@ -24,3 +24,7 @@ When supported, it uses CSS Grid — which is a _relatively_ new CSS property. I
 One of the main utilities of progressively enhancing a web page is to be able to give newer browsers newer features, to improve the looks of user experience of the website.
 
 <!-- We've only talked about CSS up until now, but progressive enhancement is something often implemented in JavaScript as well. A 'low-hanging fruit'-example would be the `fetch` API. -->
+
+
+## Resources
+- Dwyer, S. (2009, April 22). Progressive Enhancement: What It Is, And How To Use It? https://www.smashingmagazine.com. https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
