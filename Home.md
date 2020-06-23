@@ -8,7 +8,7 @@
 ## Front-end 2
 
 - [Progressive Enhancement](https://github.com/didiercatz/bt/wiki/Progressive-Enhancement)
-- [Higher Order Functions](https://github.com/didiercatz/bt/wiki/Higher-Order-Functions)
+- [Loops & Higher Order Functions](https://github.com/didiercatz/bt/wiki/Loops-&-Higher-Order-Functions)
 - [Hoisting, Scope & Closures](https://github.com/didiercatz/bt/wiki/Hoisting,-Scope-&-Closures)
 - [A2](https://github.com/didiercatz/bt/wiki/A2)
 
