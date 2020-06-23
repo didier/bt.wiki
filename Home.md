@@ -9,3 +9,4 @@
 
 - [Progressive Enhancement](https://github.com/didiercatz/bt/wiki/Progressive-Enhancement)
 - [Higher Order Functions](https://github.com/didiercatz/bt/wiki/Higher-Order-Functions)
+- [Hoisting, Scope& Closures](https://github.com/didiercatz/bt/wiki/Hoisting,-Scope-&-Closures)
